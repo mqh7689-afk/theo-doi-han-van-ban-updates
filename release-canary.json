@@ -1,0 +1,8 @@
+{
+  "version": "3.1.2",
+  "status": "stable",
+  "minCoreVersion": "3.0.0",
+  "appJs": "versions/3.1.2/app.js",
+  "sha256": "e837ab05bd32190a4d35d70f9ffaad2aed08ffc728767ac19e5f611da50d0c1d",
+  "signature": "EIY0zZWxv_OTV_wTvMxomcvfAFjrYbDtSblljRgNbpaW-_wIgzBPIcHdiacMuOtOEqF1nhTV6Rv85y2AY3Qd-g"
+}
