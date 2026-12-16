@@ -1,8 +1,8 @@
 {
-  "version": "3.1.0",
+  "version": "3.1.2",
   "status": "stable",
   "minCoreVersion": "3.0.0",
-  "appJs": "versions/3.1.0/app.js",
-  "sha256": "65d7b28647aa2295475928c39e96322c9f26483247eca40622fa50ba6de509c3",
-  "signature": "CEcoN2Lizs9rYL2k2AH00lvmb7Ka_o1u6IiVjkBZx21mjbGV0tKGyHYmEeI618eIWi10zEzU7HGNuBzFZnXCVQ"
+  "appJs": "versions/3.1.2/app.js",
+  "sha256": "e837ab05bd32190a4d35d70f9ffaad2aed08ffc728767ac19e5f611da50d0c1d",
+  "signature": "EIY0zZWxv_OTV_wTvMxomcvfAFjrYbDtSblljRgNbpaW-_wIgzBPIcHdiacMuOtOEqF1nhTV6Rv85y2AY3Qd-g"
 }
